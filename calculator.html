@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator - PocketVest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <section>
+    <h2>Investment Calculator</h2>
+    <div class="form-box">
+      <label>Type</label>
+      <select id="type"><option value="sip">Monthly SIP</option><option value="lump">Lumpsum</option></select>
+      <label>Amount (&#8377;)</label><input type="number" id="amount" value="1000" />
+      <label>Expected Return (% per year)</label><input type="number" id="rate" value="12" />
+      <label>Time (years)</label><input type="number" id="years" value="5" />
+      <button class="btn" onclick="calculate()">Calculate</button>
+      <div class="result" id="result">Enter values and press Calculate.</div>
+    </div>
+  </section>
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+  <script>renderLayout();</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - PocketVest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <section>
+    <h2>Login to Your Account</h2>
+    <form class="form-box" onsubmit="loginUser(event)">
+      <label>Email</label><input type="email" name="email" placeholder="Enter your email" required />
+      <label>Password</label><input type="password" name="password" placeholder="Enter your password" required />
+      <button type="submit" class="btn">Login</button>
+      <div class="msg" id="msg"></div>
+    </form>
+    <p style="margin-top:14px">New here? <a href="register.html">Create Account</a></p>
+  </section>
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+  <script>renderLayout();</script>
+</body>
+</html>

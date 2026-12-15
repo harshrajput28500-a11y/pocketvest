@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plans - PocketVest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="site-header"></div>
+  <section>
+    <h2>Our Investment Plans</h2>
+    <div class="cards" id="plan-cards"></div>
+    <table id="compare"><thead><tr><th>Plan</th><th>Expected Return</th><th>Risk</th></tr></thead><tbody></tbody></table>
+    <p class="disclaimer">Returns shown are illustrative assumptions for learning. Real investments carry market risk.</p>
+  </section>
+  <div id="site-footer"></div>
+  <script src="app.js"></script>
+  <script>renderLayout();document.getElementById("plan-cards").innerHTML = PLANS.map(p =>
+    `<div class="card"><h3>${p.name}</h3><div class="rate">${p.rate}% p.a.</div><p>${p.about}</p><p><b>Risk:</b> ${p.risk}</p>
+     <a class="btn" href="dashboard.html">Invest</a></div>`).join("");
+  document.querySelector("#compare tbody").innerHTML = PLANS.map(p => `<tr><td>${p.name}</td><td>${p.rate}%</td><td>${p.risk}</td></tr>`).join("");</script>
+</body>
+</html>
